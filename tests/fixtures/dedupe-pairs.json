@@ -1,0 +1,22 @@
+[
+  {
+    "a": "OpenAI launches reasoning model update for coding benchmarks",
+    "b": "OpenAI releases reasoning model update on coding benchmarks",
+    "shouldMatch": true
+  },
+  {
+    "a": "ISRO successfully tests cryogenic upper stage engine in Mahendragiri",
+    "b": "ISRO tests cryogenic upper stage engine at Mahendragiri facility",
+    "shouldMatch": true
+  },
+  {
+    "a": "EU regulators open antitrust inquiry into cloud licensing terms",
+    "b": "MIT researchers design soft magnetic actuators for micro-robotics",
+    "shouldMatch": false
+  },
+  {
+    "a": "GitHub adds passkey enforcement for enterprise organizations",
+    "b": "Inc42 reports Bengaluru fintech startups raise seed funding",
+    "shouldMatch": false
+  }
+]

@@ -1,0 +1,100 @@
+dedupe:
+  trigram_threshold: 0.55
+  window_hours: 48
+
+ranking:
+  weights:
+    recency: 0.35
+    independent_sources: 0.30
+    tier_weight: 0.20
+    topic_relevance: 0.15
+  recency_half_life_hours: 18
+  max_independent_sources_cap: 5
+  max_per_publisher_desk: 2
+  max_per_publisher_the_5: 1
+
+drafting:
+  top_clusters: 10
+  top_papers: 6
+  summary_min_words: 38
+  summary_max_words: 65
+  copy_ngram_words: 12
+  prompt_version: "v1"
+
+paywalled_domains:
+  - technologyreview.com
+  - ft.com
+  - wsj.com
+  - bloomberg.com
+  - economist.com
+  - theinformation.com
+  - businessinsider.com
+
+india_entities:
+  - india
+  - indian
+  - bengaluru
+  - bangalore
+  - mumbai
+  - delhi
+  - new delhi
+  - hyderabad
+  - chennai
+  - pune
+  - kolkata
+  - isro
+  - rbi
+  - sebi
+  - npci
+  - upi
+  - aadhaar
+  - ondc
+  - meity
+  - iit
+  - iisc
+  - flipkart
+  - razorpay
+  - zerodha
+  - zomato
+  - swiggy
+  - sarvam
+  - krutrim
+  - infosys
+  - tcs
+  - reliance
+  - jio
+
+topics:
+  ai:
+    keywords: [ai, artificial intelligence, llm, model, transformer, neural, deepmind, openai, anthropic, gemini, diffusion, agent, inference, reasoning, benchmark]
+    desk_override: frontiers
+  robotics:
+    keywords: [robot, robotics, humanoid, autonomous, drone, actuator, manipulation]
+    desk_override: frontiers
+  quantum:
+    keywords: [quantum, qubit, entanglement, superconducting]
+    desk_override: frontiers
+  space:
+    keywords: [space, rocket, satellite, orbit, nasa, isro, telescope, mars, lunar]
+    desk_override: frontiers
+  biotech:
+    keywords: [biotech, crispr, genome, protein, alphafold, mrna, clinical trial]
+    desk_override: frontiers
+  semiconductors:
+    keywords: [chip, semiconductor, silicon, gpu, npu, tpu, tsmc, nvidia, foundry, risc-v, wafer]
+    desk_override: frontiers
+  security:
+    keywords: [security, vulnerability, cve, zero-day, breach, ransomware, encryption, passkey, auth]
+    desk_override: workshop
+  open-source:
+    keywords: [open source, open-source, github, repository, linux, rust, typescript, compiler, sdk, developer]
+    desk_override: workshop
+  policy:
+    keywords: [regulation, antitrust, privacy, court, eu, ftc, parliament, policy, copyright, tariff, ban]
+    desk_override: world
+  funding:
+    keywords: [funding, raised, series a, series b, seed round, valuation, ipo, acquisition, merger, revenue, earnings, startup]
+    desk_override: economy
+  climate:
+    keywords: [battery, solar, fusion, grid, carbon, climate, ev, energy storage]
+    desk_override: frontiers

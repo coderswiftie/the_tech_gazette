@@ -1,0 +1,342 @@
+{
+  "configured": true,
+  "requestedDate": "2026-12-21",
+  "editionDate": "2026-12-21",
+  "editionPublishedAt": "2026-12-21T02:30:00Z",
+  "isTodayApproved": true,
+  "lastUpdatedAt": "2026-12-21T12:00:00Z",
+  "the5": [
+    {
+      "position": 1,
+      "clusterSourceCount": 3,
+      "draft": {
+        "id": "11111111-1111-4111-8111-111111111101",
+        "cluster_id": "22222222-2222-4222-8222-222222222201",
+        "item_id": null,
+        "type": "the_5",
+        "headline": "Open-weights inference engines push edge latency below 40 milliseconds",
+        "summary": "Independent labs released quantized kernel updates that cut memory bandwidth use across laptop-class processors. Early benchmarks across three open runtimes show steady throughput without server offloading, giving smaller developer teams a practical path to run local coding and triage assistants reliably.",
+        "why_it_matters": "Lower local inference cost shifts routine developer tooling off metered cloud endpoints.",
+        "claims": [
+          {
+            "text": "Benchmarks show latency under 40 milliseconds.",
+            "source_url": "https://example.com/primary/edge-kernels",
+            "status": "verified_primary"
+          }
+        ],
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "status": "approved",
+        "reviewed_by": "editor@tomorrowinc.example",
+        "reviewed_at": "2026-12-21T02:15:00Z"
+      },
+      "deeperLinks": [
+        {
+          "id": "dl-1",
+          "url": "https://example.com/primary/edge-kernels",
+          "title": "Technical note on quantized edge attention kernels",
+          "publisher": "Hugging Face Blog",
+          "published_at": "2026-12-20T18:00:00Z",
+          "paywalled": false,
+          "is_primary": true
+        },
+        {
+          "id": "dl-2",
+          "url": "https://example.com/news/edge-coverage",
+          "title": "Why local AI runtimes are catching up to hosted APIs",
+          "publisher": "Ars Technica",
+          "published_at": "2026-12-21T01:00:00Z",
+          "paywalled": false,
+          "is_primary": false
+        }
+      ],
+      "corrections": []
+    },
+    {
+      "position": 2,
+      "clusterSourceCount": 2,
+      "draft": {
+        "id": "11111111-1111-4111-8111-111111111102",
+        "cluster_id": "22222222-2222-4222-8222-222222222202",
+        "item_id": null,
+        "type": "the_5",
+        "headline": "India's digital public infrastructure guidelines add verifiable consent logs",
+        "summary": "Updated technical specifications published this week require participating gateways to expose user-auditable consent receipts across health and financial data exchanges. Implementation timelines span two quarters so smaller fintech integrators can migrate existing webhooks without breaking active user flows.",
+        "why_it_matters": "Standardised consent logs tighten accountability across high-volume API ecosystems.",
+        "claims": [
+          {
+            "text": "Implementation timelines span two quarters.",
+            "source_url": "https://example.com/news/consent-logs",
+            "status": "reported"
+          }
+        ],
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "status": "approved",
+        "reviewed_by": "editor@tomorrowinc.example",
+        "reviewed_at": "2026-12-21T02:16:00Z"
+      },
+      "deeperLinks": [
+        {
+          "id": "dl-3",
+          "url": "https://example.com/news/consent-logs",
+          "title": "Consent log guidelines published for data gateways",
+          "publisher": "MediaNama",
+          "published_at": "2026-12-20T14:00:00Z",
+          "paywalled": false,
+          "is_primary": false
+        }
+      ],
+      "corrections": []
+    },
+    {
+      "position": 3,
+      "clusterSourceCount": 1,
+      "draft": {
+        "id": "11111111-1111-4111-8111-111111111103",
+        "cluster_id": null,
+        "item_id": null,
+        "type": "the_5",
+        "headline": "Grid-scale sodium-ion pilots enter commercial testing in three regions",
+        "summary": "Utility operators began multi-megawatt field trials pairing sodium-ion battery packs with solar substations. While energy density trails lithium iron phosphate, lower raw material cost and wider operating temperatures make stationary storage viable without rare mineral supply bottlenecks.",
+        "why_it_matters": "Stationary storage economics are decoupling from electric-vehicle battery supply chains.",
+        "claims": [
+          {
+            "text": "Trials span three utility regions.",
+            "source_url": "https://example.com/news/sodium-grid",
+            "status": "reported"
+          }
+        ],
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "status": "approved",
+        "reviewed_by": "editor@tomorrowinc.example",
+        "reviewed_at": "2026-12-21T02:17:00Z"
+      },
+      "deeperLinks": [],
+      "corrections": []
+    },
+    {
+      "position": 4,
+      "clusterSourceCount": 1,
+      "draft": {
+        "id": "11111111-1111-4111-8111-111111111104",
+        "cluster_id": null,
+        "item_id": null,
+        "type": "the_5",
+        "headline": "Hardware security keys become mandatory for major package maintainers",
+        "summary": "Package registries are enforcing phishing-resistant multi-factor authentication on maintainers of widely depended-upon libraries. The policy aims to curb credential-stuffing compromises after several high-profile maintainer account takeovers disrupted downstream enterprise continuous integration pipelines earlier this year.",
+        "why_it_matters": "Supply-chain security defaults are moving upstream to individual maintainers.",
+        "claims": [
+          {
+            "text": "Phishing-resistant MFA is enforced for top maintainers.",
+            "source_url": "https://example.com/news/registry-mfa",
+            "status": "verified_primary"
+          }
+        ],
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "status": "approved",
+        "reviewed_by": "editor@tomorrowinc.example",
+        "reviewed_at": "2026-12-21T02:18:00Z"
+      },
+      "deeperLinks": [],
+      "corrections": []
+    },
+    {
+      "position": 5,
+      "clusterSourceCount": 1,
+      "draft": {
+        "id": "11111111-1111-4111-8111-111111111105",
+        "cluster_id": null,
+        "item_id": null,
+        "type": "the_5",
+        "headline": "Modular satellite bus completes thermal vacuum qualification",
+        "summary": "Engineering teams verified thermal stability across 14 orbital simulation cycles for a standardised small-satellite chassis. Standard mechanical and power interfaces allow university and startup payloads to swap instruments without redesigning primary flight avionics from scratch.",
+        "why_it_matters": "Common bus interfaces compress launch preparation timelines for small missions.",
+        "claims": [
+          {
+            "text": "Chassis passed 14 simulation cycles.",
+            "source_url": "https://example.com/news/sat-bus",
+            "status": "verified_primary"
+          }
+        ],
+        "model": "gemini-3.5-flash-lite",
+        "prompt_version": "v1",
+        "status": "approved",
+        "reviewed_by": "editor@tomorrowinc.example",
+        "reviewed_at": "2026-12-21T02:19:00Z"
+      },
+      "deeperLinks": [],
+      "corrections": []
+    }
+  ],
+  "wire": {
+    "world": [
+      {
+        "item": {
+          "id": "33333333-3333-4333-8333-333333333301",
+          "source_id": "medianama",
+          "kind": "news",
+          "url": "https://example.com/wire/telecom-spectrum",
+          "canonical_url": "https://example.com/wire/telecom-spectrum",
+          "title": "Regulator seeks comment on satellite backhaul spectrum allocation",
+          "excerpt": "Consultation paper invites technical feedback from terrestrial and satellite operators.",
+          "authors": [],
+          "published_at": "2026-12-21T10:00:00Z",
+          "fetched_at": "2026-12-21T10:05:00Z",
+          "desk": "world",
+          "region": "india",
+          "topics": ["policy"],
+          "cluster_id": null,
+          "score": 0.82,
+          "status": "live",
+          "metadata": {}
+        },
+        "sourceName": "MediaNama",
+        "paywalled": false,
+        "deeperLinks": []
+      },
+      {
+        "item": {
+          "id": "33333333-3333-4333-8333-333333333302",
+          "source_id": "arstechnica",
+          "kind": "news",
+          "url": "https://example.com/wire/browser-interop",
+          "canonical_url": "https://example.com/wire/browser-interop",
+          "title": "Browser vendors publish shared interoperability roadmap for CSS anchor positioning",
+          "excerpt": "",
+          "authors": [],
+          "published_at": "2026-12-21T09:00:00Z",
+          "fetched_at": "2026-12-21T09:05:00Z",
+          "desk": "world",
+          "region": "global",
+          "topics": ["open-source"],
+          "cluster_id": null,
+          "score": 0.74,
+          "status": "live",
+          "metadata": {}
+        },
+        "sourceName": "Ars Technica",
+        "paywalled": false,
+        "deeperLinks": []
+      }
+    ],
+    "frontiers": [
+      {
+        "item": {
+          "id": "33333333-3333-4333-8333-333333333303",
+          "source_id": "mit-tech-review",
+          "kind": "news",
+          "url": "https://www.technologyreview.com/example-story",
+          "canonical_url": "https://www.technologyreview.com/example-story",
+          "title": "Cryogenic control electronics move closer to qubit arrays",
+          "excerpt": "",
+          "authors": [],
+          "published_at": "2026-12-21T08:00:00Z",
+          "fetched_at": "2026-12-21T08:05:00Z",
+          "desk": "frontiers",
+          "region": "global",
+          "topics": ["quantum"],
+          "cluster_id": null,
+          "score": 0.79,
+          "status": "live",
+          "metadata": { "paywalled": true }
+        },
+        "sourceName": "MIT Technology Review",
+        "paywalled": true,
+        "deeperLinks": []
+      }
+    ],
+    "lab": [],
+    "economy": [],
+    "workshop": []
+  },
+  "research": [
+    {
+      "item": {
+        "id": "44444444-4444-4444-8444-444444444401",
+        "source_id": "arxiv-cs-ai",
+        "kind": "paper",
+        "url": "https://arxiv.org/abs/2612.01234",
+        "canonical_url": "https://arxiv.org/abs/2612.01234",
+        "title": "Sparse Attention Routing for Edge Reasoning",
+        "excerpt": "Evaluates sparse routing across 4-bit quantized models.",
+        "authors": ["Mei Lin", "Rohan Patel"],
+        "published_at": "2026-12-21T00:00:00Z",
+        "fetched_at": "2026-12-21T00:15:00Z",
+        "desk": "lab",
+        "region": "global",
+        "topics": ["cs.AI"],
+        "cluster_id": null,
+        "score": 0.75,
+        "status": "live",
+        "metadata": { "arxiv_category": "cs.AI" }
+      },
+      "sourceName": "arXiv cs.AI",
+      "approvedNote": "The authors show that selective sparse attention preserves reasoning accuracy on 4-bit edge models while reducing memory bandwidth requirements."
+    }
+  ],
+  "opportunities": [
+    {
+      "id": "55555555-5555-4555-8555-555555555501",
+      "title": "India FOSS Systems Fellowship",
+      "organisation": "FOSS United",
+      "category": "fellowship",
+      "field": "Open source",
+      "location_text": "Bengaluru / Remote",
+      "region": "india",
+      "work_mode": "hybrid",
+      "eligibility": ["Students", "Independent developers"],
+      "compensation": "funded",
+      "deadline": "2026-12-25T18:29:00Z",
+      "official_url": "https://fossunited.org/grants",
+      "first_seen_at": "2026-12-18T06:00:00Z",
+      "last_verified_at": "2026-12-21T06:00:00Z",
+      "needs_recheck": false,
+      "status": "open"
+    }
+  ],
+  "communities": [
+    {
+      "id": "66666666-6666-4666-8666-666666666601",
+      "name": "FOSS United",
+      "type": "City chapters and FOSS clubs",
+      "focus": ["open source", "systems"],
+      "city": "Bengaluru and multiple Indian cities",
+      "region": "india",
+      "is_online": true,
+      "eligibility": "Open to anyone interested in Free and Open Source Software",
+      "how_to_join": "Join a local city chapter or start a campus FOSS club",
+      "official_url": "https://fossunited.org/",
+      "last_checked_at": "2026-12-21T13:00:00Z",
+      "last_featured_on": null,
+      "needs_recheck": false,
+      "status": "approved"
+    }
+  ],
+  "buildList": [
+    {
+      "item": {
+        "id": "77777777-7777-4777-8777-777777777701",
+        "source_id": "github-search-trending",
+        "kind": "project",
+        "url": "https://github.com/acme/open-telemetry-lite",
+        "canonical_url": "https://github.com/acme/open-telemetry-lite",
+        "title": "acme/open-telemetry-lite",
+        "excerpt": "Zero-dependency OpenTelemetry collector for edge workers.",
+        "authors": ["acme"],
+        "published_at": "2026-12-20T12:00:00Z",
+        "fetched_at": "2026-12-21T06:00:00Z",
+        "desk": "build",
+        "region": "global",
+        "topics": ["open-source"],
+        "cluster_id": null,
+        "score": 0.68,
+        "status": "live",
+        "metadata": { "stars": 410, "language": "Rust" }
+      },
+      "sourceName": "GitHub Trending Repos (7d)"
+    }
+  ]
+}

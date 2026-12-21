@@ -1,0 +1,235 @@
+# Candidate sources from docs/BUILD_PLAN.md Section 5.
+# Run `pnpm check-sources` to verify feed parsing, freshness, and reuse terms.
+# Do NOT set allow_scrape: true without recording who checked the publisher's terms.
+
+sources:
+  - id: techcrunch
+    name: TechCrunch
+    adapter: rss
+    url: https://techcrunch.com/feed/
+    desk: world
+    region: global
+    tier: 3
+    enabled: true
+    allow_scrape: false
+    terms_note: "Pending review via check-sources; RSS headline/excerpt/link only."
+
+  - id: arstechnica
+    name: Ars Technica
+    adapter: rss
+    url: https://feeds.arstechnica.com/arstechnica/index
+    desk: world
+    region: global
+    tier: 3
+    enabled: true
+    allow_scrape: false
+    terms_note: "Pending review via check-sources; RSS headline/excerpt/link only."
+
+  - id: theverge
+    name: The Verge
+    adapter: rss
+    url: https://www.theverge.com/rss/index.xml
+    desk: world
+    region: global
+    tier: 3
+    enabled: true
+    allow_scrape: false
+    terms_note: "Pending review via check-sources; RSS headline/excerpt/link only."
+
+  - id: medianama
+    name: MediaNama
+    adapter: rss
+    url: https://www.medianama.com/feed/
+    desk: world
+    region: india
+    tier: 3
+    enabled: true
+    allow_scrape: false
+    terms_note: "Pending review via check-sources; RSS headline/excerpt/link only."
+
+  - id: inc42
+    name: Inc42
+    adapter: rss
+    url: https://inc42.com/feed/
+    desk: economy
+    region: india
+    tier: 3
+    enabled: true
+    allow_scrape: false
+    terms_note: "Pending review via check-sources; RSS headline/excerpt/link only."
+
+  - id: entrackr
+    name: Entrackr
+    adapter: rss
+    url: https://entrackr.com/rss
+    desk: economy
+    region: india
+    tier: 3
+    enabled: true
+    allow_scrape: false
+    terms_note: "Pending review via check-sources; RSS headline/excerpt/link only."
+
+  - id: mit-tech-review
+    name: MIT Technology Review
+    adapter: rss
+    url: https://www.technologyreview.com/feed/
+    desk: frontiers
+    region: global
+    tier: 3
+    enabled: true
+    allow_scrape: false
+    terms_note: "Pending review via check-sources; RSS headline/excerpt/link only."
+
+  - id: ieee-spectrum
+    name: IEEE Spectrum
+    adapter: rss
+    url: https://spectrum.ieee.org/feeds/feed.rss
+    desk: frontiers
+    region: global
+    tier: 3
+    enabled: true
+    allow_scrape: false
+    terms_note: "Pending review via check-sources; RSS headline/excerpt/link only."
+
+  - id: deepmind
+    name: Google DeepMind
+    adapter: rss
+    url: https://deepmind.google/blog/rss.xml
+    desk: frontiers
+    region: global
+    tier: 1
+    enabled: true
+    allow_scrape: false
+    terms_note: "Primary source blog RSS; headline/excerpt/link only."
+
+  - id: openai
+    name: OpenAI
+    adapter: rss
+    url: https://openai.com/news/rss.xml
+    desk: frontiers
+    region: global
+    tier: 1
+    enabled: true
+    allow_scrape: false
+    terms_note: "Primary source news RSS; headline/excerpt/link only."
+
+  - id: nasa
+    name: NASA
+    adapter: rss
+    url: https://www.nasa.gov/feed/
+    desk: frontiers
+    region: global
+    tier: 1
+    enabled: true
+    allow_scrape: false
+    terms_note: "US government public domain RSS; headline/excerpt/link only."
+
+  - id: mit-news
+    name: MIT News
+    adapter: rss
+    url: https://news.mit.edu/rss/feed
+    desk: lab
+    region: global
+    tier: 2
+    enabled: true
+    allow_scrape: false
+    terms_note: "University research news RSS; headline/excerpt/link only."
+
+  - id: arxiv-cs-ai
+    name: arXiv cs.AI
+    adapter: arxiv
+    url: https://rss.arxiv.org/rss/cs.AI
+    desk: lab
+    region: global
+    tier: 1
+    enabled: true
+    allow_scrape: false
+    terms_note: "arXiv descriptive metadata is CC0; max 1 req per 3s; link to abstract page."
+
+  - id: arxiv-cs-lg
+    name: arXiv cs.LG
+    adapter: arxiv
+    url: https://rss.arxiv.org/rss/cs.LG
+    desk: lab
+    region: global
+    tier: 1
+    enabled: true
+    allow_scrape: false
+    terms_note: "arXiv descriptive metadata is CC0; max 1 req per 3s; link to abstract page."
+
+  - id: arxiv-cs-cl
+    name: arXiv cs.CL
+    adapter: arxiv
+    url: https://rss.arxiv.org/rss/cs.CL
+    desk: lab
+    region: global
+    tier: 1
+    enabled: true
+    allow_scrape: false
+    terms_note: "arXiv descriptive metadata is CC0; max 1 req per 3s; link to abstract page."
+
+  - id: arxiv-cs-ro
+    name: arXiv cs.RO
+    adapter: arxiv
+    url: https://rss.arxiv.org/rss/cs.RO
+    desk: lab
+    region: global
+    tier: 1
+    enabled: true
+    allow_scrape: false
+    terms_note: "arXiv descriptive metadata is CC0; max 1 req per 3s; link to abstract page."
+
+  - id: arxiv-quant-ph
+    name: arXiv quant-ph
+    adapter: arxiv
+    url: https://rss.arxiv.org/rss/quant-ph
+    desk: lab
+    region: global
+    tier: 1
+    enabled: true
+    allow_scrape: false
+    terms_note: "arXiv descriptive metadata is CC0; max 1 req per 3s; link to abstract page."
+
+  - id: github-blog
+    name: GitHub Blog
+    adapter: rss
+    url: https://github.blog/feed/
+    desk: workshop
+    region: global
+    tier: 1
+    enabled: true
+    allow_scrape: false
+    terms_note: "Primary developer platform blog RSS; headline/excerpt/link only."
+
+  - id: huggingface-blog
+    name: Hugging Face Blog
+    adapter: rss
+    url: https://huggingface.co/blog/feed.xml
+    desk: workshop
+    region: global
+    tier: 1
+    enabled: true
+    allow_scrape: false
+    terms_note: "Primary open-source AI platform blog RSS; headline/excerpt/link only."
+
+  - id: hackernews-show
+    name: Hacker News Show HN
+    adapter: hackernews
+    url: https://hacker-news.firebaseio.com/v0/showstories.json
+    desk: build
+    region: global
+    tier: 4
+    enabled: true
+    allow_scrape: false
+    terms_note: "Official Hacker News Firebase API."
+
+  - id: github-search-trending
+    name: GitHub Trending Repos (7d)
+    adapter: github
+    url: https://api.github.com/search/repositories
+    desk: build
+    region: global
+    tier: 4
+    enabled: true
+    allow_scrape: false
+    terms_note: "Official GitHub REST Search API for repositories created in the last 7 days."

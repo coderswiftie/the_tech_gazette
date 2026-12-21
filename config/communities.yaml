@@ -1,0 +1,195 @@
+# Seeded communities and clubs from docs/BUILD_PLAN.md Section 5.
+# Official URLs checked 2026-12-21. Logos, member lists, and member counts are never copied.
+
+communities:
+  - name: "Google Developer Groups (including GDG on Campus)"
+    type: "City and campus chapters"
+    focus: ["developer technologies", "cloud", "ai", "web", "mobile"]
+    city: "Multiple cities"
+    region: "global"
+    is_online: true
+    eligibility: "Open to developers and students"
+    how_to_join: "Find a local city or campus chapter and RSVP on the GDG platform"
+    official_url: "https://developers.google.com/community/gdg"
+    last_checked_at: "2026-12-21T13:00:00Z"
+    status: "approved"
+
+  - name: "FOSS United"
+    type: "City chapters and FOSS clubs"
+    focus: ["open source", "systems", "community"]
+    city: "Bengaluru and multiple Indian cities"
+    region: "india"
+    is_online: true
+    eligibility: "Open to anyone interested in Free and Open Source Software"
+    how_to_join: "Join a local city chapter or start/join a campus FOSS club via the website"
+    official_url: "https://fossunited.org/"
+    last_checked_at: "2026-12-21T13:00:00Z"
+    status: "approved"
+
+  - name: "Hasgeek"
+    type: "Community and conferences"
+    focus: ["engineering practice", "data", "security", "cloud"]
+    city: "Bengaluru"
+    region: "india"
+    is_online: true
+    eligibility: "Open to practitioners, engineers, and researchers"
+    how_to_join: "Register for community discussions, meetups, and conferences on Hasgeek"
+    official_url: "https://hasgeek.com/"
+    last_checked_at: "2026-12-21T13:00:00Z"
+    status: "approved"
+
+  - name: "null — The Open Security Community"
+    type: "Chapters"
+    focus: ["security", "infosec"]
+    city: "Multiple cities"
+    region: "india"
+    is_online: true
+    eligibility: "Open to security practitioners, students, and enthusiasts"
+    how_to_join: "Browse upcoming city chapter meets (humla, bachav, puliya) and RSVP"
+    official_url: "https://null.community/"
+    last_checked_at: "2026-12-21T13:00:00Z"
+    status: "approved"
+
+  - name: "OWASP"
+    type: "Chapters"
+    focus: ["application security", "security"]
+    city: "Multiple cities"
+    region: "global"
+    is_online: true
+    eligibility: "Open to all; chapter meetings are free to attend"
+    how_to_join: "Locate a nearby local chapter on the OWASP website and attend open meetings"
+    official_url: "https://owasp.org/"
+    last_checked_at: "2026-12-21T13:00:00Z"
+    status: "approved"
+
+  - name: "BangPypers"
+    type: "City group"
+    focus: ["python", "software engineering"]
+    city: "Bengaluru"
+    region: "india"
+    is_online: false
+    eligibility: "Open to Python programmers of all experience levels"
+    how_to_join: "Follow meetup announcements and workshops on the BangPypers portal"
+    official_url: "https://bangalore.pythonindia.org/"
+    last_checked_at: "2026-12-21T13:00:00Z"
+    status: "approved"
+
+  - name: "PyLadies"
+    type: "Chapters"
+    focus: ["python", "women in tech"]
+    city: "Multiple cities"
+    region: "global"
+    is_online: true
+    eligibility: "Mentorship group focused on women and gender minorities in Python"
+    how_to_join: "Connect with a local chapter or apply to start a chapter on PyLadies"
+    official_url: "https://pyladies.com/"
+    last_checked_at: "2026-12-21T13:00:00Z"
+    status: "approved"
+
+  - name: "PyData"
+    type: "Meetups and conferences"
+    focus: ["data science", "python", "machine learning"]
+    city: "Multiple cities"
+    region: "global"
+    is_online: true
+    eligibility: "Open to data scientists, researchers, and tool developers"
+    how_to_join: "Join a local PyData chapter meetup or conference via NumFOCUS PyData"
+    official_url: "https://pydata.org/"
+    last_checked_at: "2026-12-21T13:00:00Z"
+    status: "approved"
+
+  - name: "Women Techmakers"
+    type: "Programme"
+    focus: ["women in technology", "community"]
+    city: "Global"
+    region: "global"
+    is_online: true
+    eligibility: "Open to women and allies building technology careers"
+    how_to_join: "Become a member or ambassador via the Women Techmakers programme page"
+    official_url: "https://www.technovation.org/women-techmakers/"
+    last_checked_at: "2026-12-21T13:00:00Z"
+    status: "approved"
+
+  - name: "CNCF Community Groups"
+    type: "Local groups"
+    focus: ["cloud native", "kubernetes", "infrastructure"]
+    city: "Multiple cities"
+    region: "global"
+    is_online: true
+    eligibility: "Open to cloud-native engineers and students"
+    how_to_join: "Join a regional or city CNCF chapter on the community portal"
+    official_url: "https://community.cncf.io/"
+    last_checked_at: "2026-12-21T13:00:00Z"
+    status: "approved"
+
+  - name: "ACM Student Chapters"
+    type: "Campus clubs"
+    focus: ["computing", "computer science", "research"]
+    city: "University campuses"
+    region: "global"
+    is_online: false
+    eligibility: "University and college students"
+    how_to_join: "Join an existing campus chapter or charter one with faculty sponsorship"
+    official_url: "https://www.acm.org/chapters/students"
+    last_checked_at: "2026-12-21T13:00:00Z"
+    status: "approved"
+
+  - name: "IEEE Computer Society Student Chapters"
+    type: "Campus clubs"
+    focus: ["computing", "engineering", "research"]
+    city: "University campuses"
+    region: "global"
+    is_online: false
+    eligibility: "Undergraduate and graduate students in computing and engineering"
+    how_to_join: "Connect with your college IEEE Student Branch Computer Society chapter"
+    official_url: "https://www.computer.org/"
+    last_checked_at: "2026-12-21T13:00:00Z"
+    status: "approved"
+
+  - name: "Major League Hacking"
+    type: "Student hackathon league"
+    focus: ["hackathons", "student builders"]
+    city: "Global"
+    region: "global"
+    is_online: true
+    eligibility: "Students and recent graduates"
+    how_to_join: "Browse the official season schedule and register for member hackathons"
+    official_url: "https://mlh.io/"
+    last_checked_at: "2026-12-21T13:00:00Z"
+    status: "approved"
+
+  - name: "Microsoft Student Ambassadors"
+    type: "Student programme"
+    focus: ["cloud", "ai", "developer technologies"]
+    city: "Global"
+    region: "global"
+    is_online: true
+    eligibility: "Enrolled university and college students"
+    how_to_join: "Apply online through the Microsoft Student Ambassadors portal"
+    official_url: "https://mvp.microsoft.com/studentambassadors"
+    last_checked_at: "2026-12-21T13:00:00Z"
+    status: "approved"
+
+  - name: "GitHub Campus Experts"
+    type: "Student programme"
+    focus: ["community building", "open source", "developer tools"]
+    city: "Global"
+    region: "global"
+    is_online: true
+    eligibility: "University students aged 18+ with GitHub Student Developer Pack"
+    how_to_join: "Apply during open application cohorts on GitHub Education"
+    official_url: "https://education.github.com/experts"
+    last_checked_at: "2026-12-21T13:00:00Z"
+    status: "approved"
+
+  - name: "AWS Student Builder Groups"
+    type: "Campus clubs"
+    focus: ["cloud", "infrastructure"]
+    city: "University campuses"
+    region: "global"
+    is_online: true
+    eligibility: "Post-secondary students aged 18+"
+    how_to_join: "Join a campus group or apply to lead one via AWS Builder Center"
+    official_url: "https://builder.aws.com/"
+    last_checked_at: "2026-12-21T13:00:00Z"
+    status: "approved"

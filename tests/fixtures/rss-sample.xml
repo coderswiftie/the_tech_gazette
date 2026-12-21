@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>Example Tech Wire</title>
+    <link>https://example.com/</link>
+    <item>
+      <title>ISRO clears &amp; tests reusable launch stage in Bengaluru</title>
+      <link>https://example.com/news/isro-stage?utm_source=rss&amp;fbclid=abc123</link>
+      <pubDate>Mon, 21 Dec 2026 08:00:00 GMT</pubDate>
+      <dc:creator>Asha Rao</dc:creator>
+      <description><![CDATA[<p>Engineers completed a 120-second static test in Karnataka with <strong>three</strong> thrust chambers.</p>]]></description>
+    </item>
+    <item>
+      <title>Relative URL story without excerpt</title>
+      <link>/briefs/open-silicon-update?ref=feed</link>
+      <pubDate>Mon, 21 Dec 2099 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title></title>
+      <link>https://example.com/missing-title</link>
+    </item>
+  </channel>
+</rss>

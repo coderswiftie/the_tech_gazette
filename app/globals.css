@@ -4,9 +4,10 @@
   color-scheme: light;
   --paper: #ffffff;
   --ink: #171717;
-  --muted: #66615a;
-  --rule: #a9a39a;
+  --muted: #5c5c5c;
+  --rule: #d9d6d2;
   --accent: #381932;
+  --tint: #efecf0;
 }
 
 @layer base {
@@ -20,7 +21,7 @@
   body {
     background-color: var(--paper);
     color: var(--ink);
-    font-size: 1.125rem;
+    font-size: 1.0625rem;
     line-height: 1.6;
     margin: 0;
     text-align: start;
@@ -67,6 +68,18 @@
   font-weight: 400;
 }
 
+.font-mono-label {
+  font-family: var(--font-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+.hero-plate {
+  container: hero-plate / inline-size;
+}
+
+.hero-plate-mark {
+  font-size: clamp(0.6875rem, 2.2cqi, 0.8125rem);
+}
+
 .skip-link {
   position: absolute;
   left: -9999px;
@@ -90,7 +103,7 @@ details.go-deeper > summary {
   align-items: center;
   gap: 0.35rem;
   color: var(--accent);
-  font-size: 0.9375rem;
+  font-size: 0.875rem;
   font-weight: 500;
   text-decoration: underline;
   text-underline-offset: 0.18em;

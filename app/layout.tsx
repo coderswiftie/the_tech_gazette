@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Inter, Italianno, Newsreader } from "next/font/google";
+import { IBM_Plex_Mono, Inter, Italianno, Newsreader } from "next/font/google";
 import "./globals.css";
 
 const newsreader = Newsreader({
@@ -18,6 +18,13 @@ const italianno = Italianno({
 const inter = Inter({
   subsets: ["latin"],
   variable: "--font-inter",
+  display: "swap",
+});
+
+const ibmPlexMono = IBM_Plex_Mono({
+  weight: ["400", "500"],
+  subsets: ["latin"],
+  variable: "--font-mono",
   display: "swap",
 });
 
@@ -46,7 +53,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${newsreader.variable} ${italianno.variable} ${inter.variable}`}
+      className={`${newsreader.variable} ${italianno.variable} ${inter.variable} ${ibmPlexMono.variable}`}
     >
       <body>
         <a href="#content" className="skip-link">

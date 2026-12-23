@@ -7,7 +7,8 @@ test.describe("The Tech Gazette public pages", () => {
     await page.goto("/");
 
     await expect(page.locator("header")).toContainText("The Tech Gazette");
-    await expect(page.getByRole("heading", { name: "The 5" })).toBeVisible();
+    await expect(page.locator("figure.hero-plate")).toBeVisible();
+    await expect(page.getByRole("heading", { name: /The 5/i })).toBeVisible();
     await expect(page.getByRole("heading", { name: "The Wire" })).toBeVisible();
     await expect(page.getByRole("heading", { name: "Research" })).toBeVisible();
     await expect(page.getByRole("heading", { name: "Opportunities" })).toBeVisible();

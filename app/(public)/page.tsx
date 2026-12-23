@@ -4,8 +4,8 @@ import { DailyEditionView } from "@/components/DailyEditionView";
 import { SiteChrome } from "@/components/SiteChrome";
 import { getEditionViewData, type TodayViewData } from "@/lib/db/queries";
 import {
-  formatEditionDate,
   formatKolkataTimestamp,
+  formatUtilityDate,
   getKolkataDateString,
   getNowMs,
 } from "@/lib/time";
@@ -29,7 +29,7 @@ export default async function TodayPage() {
   return (
     <SiteChrome
       currentPath="/"
-      editionDateLabel={formatEditionDate(displayDate)}
+      utilityDateLabel={formatUtilityDate(displayDate)}
       lastUpdatedLabel={
         data.lastUpdatedAt ? formatKolkataTimestamp(data.lastUpdatedAt) : undefined
       }

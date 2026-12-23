@@ -15,8 +15,8 @@ export default async function ArchiveIndexPage() {
   const editions = await listPublishedEditions(90);
 
   return (
-    <SiteChrome currentPath="/day">
-      <div className="mx-auto max-w-[45rem] px-5 py-10">
+    <SiteChrome currentPath="/day" utilityDateLabel="EDITION ARCHIVE">
+      <div className="mx-auto max-w-[45rem] py-10">
         <h1 className="font-serif text-3xl tracking-[-0.01em]">
           Edition archive
         </h1>

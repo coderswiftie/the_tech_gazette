@@ -22,8 +22,8 @@ export default async function AboutSourcesPage() {
     process.env.CONTACT_EMAIL?.trim() || "editorial@tomorrowinc.example";
 
   return (
-    <SiteChrome currentPath="/about/sources">
-      <div className="mx-auto max-w-[45rem] px-5 py-10 space-y-10">
+    <SiteChrome currentPath="/about/sources" utilityDateLabel="SOURCES & POLICY">
+      <div className="mx-auto max-w-[45rem] space-y-10 py-10">
         <header>
           <h1 className="font-serif text-3xl tracking-[-0.01em]">
             About The Tech Gazette

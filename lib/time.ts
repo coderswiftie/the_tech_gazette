@@ -74,6 +74,39 @@ export function formatShortKolkataTime(iso: string): string {
 }
 
 /**
+ * Formats YYYY-MM-DD as "MON 21 DEC 2026" for the utility bar.
+ */
+export function formatUtilityDate(dateStr: string): string {
+  const [y, m, d] = dateStr.split("-").map(Number);
+  if (!y || !m || !d) return dateStr.toUpperCase();
+  const utcMidday = new Date(Date.UTC(y, m - 1, d, 6, 30, 0));
+  return new Intl.DateTimeFormat("en-GB", {
+    timeZone: KOLKATA_TZ,
+    weekday: "short",
+    day: "2-digit",
+    month: "short",
+    year: "numeric",
+  })
+    .format(utcMidday)
+    .replace(/,/g, "")
+    .toUpperCase();
+}
+
+/**
+ * Formats an ISO timestamp as "07:42" (HH:MM IST) for Wire ledger rows.
+ */
+export function formatWireClock(iso: string): string {
+  const parsed = new Date(iso);
+  if (Number.isNaN(parsed.getTime())) return "--:--";
+  return new Intl.DateTimeFormat("en-GB", {
+    timeZone: KOLKATA_TZ,
+    hour: "2-digit",
+    minute: "2-digit",
+    hour12: false,
+  }).format(parsed);
+}
+
+/**
  * Formats a date-only string as "21 Dec 2026".
  */
 export function formatShortDate(isoOrDate: string | null | undefined): string {

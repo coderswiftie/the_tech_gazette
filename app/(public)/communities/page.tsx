@@ -39,8 +39,8 @@ export default async function CommunitiesPage() {
   }
 
   return (
-    <SiteChrome currentPath="/communities">
-      <div className="mx-auto max-w-[45rem] px-5 py-10">
+    <SiteChrome currentPath="/communities" utilityDateLabel="COMMUNITIES DIRECTORY">
+      <div className="mx-auto max-w-[45rem] py-10">
         <h1 className="font-serif text-3xl tracking-[-0.01em]">
           Communities &amp; clubs
         </h1>
